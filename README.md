@@ -4,13 +4,26 @@
 
 Complete ROS 2 Jazzy + Gazebo Harmonic simulation stack, perception, complementary localization, hybrid motion control, verification suite, CAD renders, and technical documentation for the **MCT443s Autonomous Mobile Robot** course project.
 
+## Autonomous Software Pipeline
+
+![MCT443s AMR End-to-End Pipeline](docs/images/pipeline_architecture.png)
+
+## Project Tasks (Task 1 & Task 2)
+
+![Task 1 and Task 2 Track Illustration](docs/images/tasks_illustration.png)
+
+### Dual-Lookahead Vision & Task 2 FSM
+
+![Dual-Lookahead Vision and Task 2 FSM](docs/images/vision_fsm_diagram.png)
+
 ## Repository Structure
 
 ```text
 .
-├── README.md                                                   # Project overview & quick start
+├── README.md                                                   # Project overview, pipeline & quick start
 ├── LICENSE
-├── docs/                                                       # Project documentation & reports
+├── docs/                                                       # Project documentation, diagrams & reports
+│   ├── images/                                                 # High-res pipeline, task & FSM diagrams
 │   ├── MCT443s_AMR_Technical_Report.docx                       # Full editable technical report (Sec. 9.1 & 9.2)
 │   ├── TECHNICAL_REPORT.md                                     # Markdown technical summary
 │   └── MCT443s Design of Autonomous Systems Project v1.0.pdf   # Course project specification
