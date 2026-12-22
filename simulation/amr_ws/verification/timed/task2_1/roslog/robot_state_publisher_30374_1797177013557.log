@@ -1,3 +1,0 @@
-[WARN] [1797177013.570688254] [kdl_parser]: The root link base_link has an inertia specified in the URDF, but KDL does not support a root link with an inertia.  As a workaround, you can add an extra dummy link to your URDF.
-[INFO] [1797177013.570753625] [robot_state_publisher]: Robot initialized
-[INFO] [1797177046.871214636] [rclcpp]: signal_handler(SIGINT/SIGTERM)

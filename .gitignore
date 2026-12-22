@@ -3,6 +3,20 @@ simulation/amr_ws/build/
 simulation/amr_ws/install/
 simulation/amr_ws/log/
 
+# Noisy intermediate dev trials & raw debug dumps (kept locally, excluded from repo)
+simulation/amr_ws/verification/runner_interrupted/
+simulation/amr_ws/verification/pilot/
+simulation/amr_ws/verification/observer/
+simulation/amr_ws/verification/timed/
+simulation/amr_ws/verification/repeat/
+simulation/amr_ws/verification/fusion/
+simulation/amr_ws/verification/direct_pursuit/
+simulation/amr_ws/verification/final/
+simulation/amr_ws/bags/initial/
+**/roslog/
+**/frames/
+**/bin/
+
 # Python caches
 **/__pycache__/
 *.pyc
