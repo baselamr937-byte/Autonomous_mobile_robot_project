@@ -1,0 +1,130 @@
+[INFO] [launch]: All log files can be found below /home/ziad-shady/Documents/Codex/2026-12-13/ok-i-installed-chatgpt-in-linux/outputs/amr_ws/verification/direct_pursuit/task2_clean/roslog/2026-12-13-19-33-44-519528-ziad-shady-HP-Pavilion-Gaming-Laptop-16-a0xxx-62950
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gz-1]: process started with pid [62978]
+[INFO] [robot_state_publisher-2]: process started with pid [62979]
+[INFO] [parameter_bridge-3]: process started with pid [62980]
+[INFO] [ultrasonic_converter.py-4]: process started with pid [62981]
+[robot_state_publisher-2] [WARN] [1797183224.601871468] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.
+[robot_state_publisher-2] [WARN] [1797183224.601891339] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.
+[robot_state_publisher-2] [WARN] [1797183224.615948968] [kdl_parser]: The root link base_link has an inertia specified in the URDF, but KDL does not support a root link with an inertia.  As a workaround, you can add an extra dummy link to your URDF.
+[robot_state_publisher-2] [INFO] [1797183224.616018442] [robot_state_publisher]: Robot initialized
+[parameter_bridge-3] [WARN] [1797183224.625775525] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.
+[parameter_bridge-3] [WARN] [1797183224.625788233] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.
+[parameter_bridge-3] [INFO] [1797183224.646297243] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797183224.647793894] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797183224.648972579] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/tf (gz.msgs.Pose_V) -> /tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797183224.649969928] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/joint_states (gz.msgs.Model) -> /joint_states (sensor_msgs/msg/JointState)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797183224.650920286] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797183224.651549752] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/image_raw (gz.msgs.Image) -> /camera/image_raw (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797183224.651829392] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/camera_info (gz.msgs.CameraInfo) -> /camera/camera_info (sensor_msgs/msg/CameraInfo)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797183224.652147225] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/imu (gz.msgs.IMU) -> /imu (sensor_msgs/msg/Imu)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797183224.652410334] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/ultrasonic/scan (gz.msgs.LaserScan) -> /ultrasonic/scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[ultrasonic_converter.py-4] [WARN] [1797183224.845425119] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.
+[ultrasonic_converter.py-4] [WARN] [1797183224.845433881] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.
+[ultrasonic_converter.py-4] [INFO] [1797183224.922861681] [ultrasonic_converter]: Ultrasonic converter started
+[INFO] [create-5]: process started with pid [63091]
+[create-5] [WARN] [1797183229.632088985] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.
+[create-5] [WARN] [1797183229.632112637] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.
+[create-5] [INFO] [1797183229.860303982] [ros_gz_sim]: Entity creation successful.
+[INFO] [create-5]: process has finished cleanly [pid 63091]
+[gz-1] libEGL warning: pci id for fd 130: 10de:28a0, driver (null)
+[gz-1] 
+[gz-1] pci id for fd 132: 10de:28a0, driver (null)
+[gz-1] pci id for fd 133: 10de:28a0, driver (null)
+[gz-1] libEGL warning: egl: failed to create dri2 screen
+[gz-1] libEGL warning: pci id for fd 130: 10de:28a0, driver (null)
+[gz-1] 
+[gz-1] pci id for fd 132: 10de:28a0, driver (null)
+[gz-1] pci id for fd 133: 10de:28a0, driver (null)
+[gz-1] libEGL warning: egl: failed to create dri2 screen
+[gz-1] libEGL warning: pci id for fd 130: 10de:28a0, driver (null)
+[gz-1] 
+[INFO] [localization.py-6]: process started with pid [63187]
+[INFO] [robot_driver.py-7]: process started with pid [63188]
+[robot_driver.py-7] [WARN] [1797183231.403515719] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.
+[robot_driver.py-7] [WARN] [1797183231.403527413] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.
+[robot_driver.py-7] [INFO] [1797183231.456250596] [robot_driver]: Robot Driver Started (L=0.248 m, r=0.0325 m, max_wheel=21.0 rad/s)
+[localization.py-6] [WARN] [1797183231.456335566] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.
+[localization.py-6] [WARN] [1797183231.456342073] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.
+[localization.py-6] [INFO] [1797183231.512562146] [localization]: Complementary fusion started with wheel weight 0.15
+[parameter_bridge-3] [INFO] [1797183231.528173596] [ros_gz_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[INFO] [esp32_vision_node.py-8]: process started with pid [63256]
+[INFO] [environment_representation.py-9]: process started with pid [63257]
+[INFO] [obstacle_detection.py-10]: process started with pid [63258]
+[environment_representation.py-9] [WARN] [1797183231.956608280] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.
+[environment_representation.py-9] [WARN] [1797183231.956617364] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.
+[obstacle_detection.py-10] [WARN] [1797183231.967635850] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.
+[obstacle_detection.py-10] [WARN] [1797183231.967651158] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.
+[obstacle_detection.py-10] [INFO] [1797183232.023693323] [obstacle_detection]: Obstacle Detection Started
+[environment_representation.py-9] [INFO] [1797183232.050928904] [environment_representation]: Environment Representation Node Started
+[obstacle_detection.py-10] [INFO] [1797183232.066180470] [obstacle_detection]: SENSOR NOT READY
+[esp32_vision_node.py-8] [WARN] [1797183232.093045489] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.
+[esp32_vision_node.py-8] [WARN] [1797183232.093054010] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.
+[esp32_vision_node.py-8] [INFO] [1797183232.199663949] [esp32_vision_node]: ESP32 Dual-Lookahead Vision started (ROS source /camera/image_raw -> 320x240 JPEG Q=80, task=task2)
+[INFO] [decision_making.py-11]: process started with pid [63384]
+[decision_making.py-11] [WARN] [1797183233.857004659] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.
+[decision_making.py-11] [WARN] [1797183233.857015005] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.
+[decision_making.py-11] [INFO] [1797183233.950144931] [decision_making]: Decision Making FSM Started
+[obstacle_detection.py-10] [INFO] [1797183234.566050301] [obstacle_detection]: PATH CLEAR
+[decision_making.py-11] [INFO] [1797183234.581105071] [decision_making]: WAITING --> FOLLOW_RIGHT
+[INFO] [controller_task2.py-12]: process started with pid [63425]
+[controller_task2.py-12] [WARN] [1797183236.920293534] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.
+[controller_task2.py-12] [WARN] [1797183236.920304323] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.
+[controller_task2.py-12] [INFO] [1797183236.981540659] [controller_task2]: Task 2 PID + Direct Pure Pursuit started, previews 0.65->0.35 m and 0.75 m
+[controller_task2.py-12] [INFO] [1797183237.232045503] [controller_task2]: Navigation State: FOLLOW_RIGHT
+[controller_task2.py-12] [INFO] [1797183237.232494143] [controller_task2]: Autonomous motion started
+[controller_task2.py-12] [INFO] [1797183237.233003672] [controller_task2]: Distance: 0.00 m | Y: -0.000 m | Obstacle: 3.59 m | State: FOLLOW_RIGHT
+[controller_task2.py-12] [INFO] [1797183239.092224820] [controller_task2]: Distance: 1.01 m | Y: 0.001 m | Obstacle: 2.62 m | State: FOLLOW_RIGHT
+[obstacle_detection.py-10] [INFO] [1797183240.566278571] [obstacle_detection]: OBSTACLE DETECTED: 1.683 m
+[decision_making.py-11] [INFO] [1797183240.580837639] [decision_making]: FOLLOW_RIGHT --> CHANGE_LEFT
+[controller_task2.py-12] [INFO] [1797183240.592052289] [controller_task2]: Navigation State: CHANGE_LEFT
+[controller_task2.py-12] [INFO] [1797183240.692413771] [controller_task2]: Distance: 2.00 m | Y: 0.002 m | Obstacle: 1.64 m | State: CHANGE_LEFT
+[obstacle_detection.py-10] [INFO] [1797183241.016132222] [obstacle_detection]: PATH CLEAR
+[controller_task2.py-12] [INFO] [1797183242.732859142] [controller_task2]: Distance: 3.00 m | Y: 0.344 m | Obstacle: inf m | State: CHANGE_LEFT
+[decision_making.py-11] [INFO] [1797183243.360793473] [decision_making]: CHANGE_LEFT --> FOLLOW_LEFT
+[controller_task2.py-12] [INFO] [1797183243.372056036] [controller_task2]: Navigation State: FOLLOW_LEFT
+[controller_task2.py-12] [INFO] [1797183244.492422989] [controller_task2]: Distance: 4.01 m | Y: 0.410 m | Obstacle: 3.62 m | State: FOLLOW_LEFT
+[controller_task2.py-12] [INFO] [1797183246.092267378] [controller_task2]: Distance: 5.00 m | Y: 0.404 m | Obstacle: 2.63 m | State: FOLLOW_LEFT
+[obstacle_detection.py-10] [INFO] [1797183247.566065946] [obstacle_detection]: OBSTACLE DETECTED: 1.693 m
+[decision_making.py-11] [INFO] [1797183247.580922834] [decision_making]: FOLLOW_LEFT --> CHANGE_RIGHT
+[controller_task2.py-12] [INFO] [1797183247.592379505] [controller_task2]: Navigation State: CHANGE_RIGHT
+[controller_task2.py-12] [INFO] [1797183247.712367556] [controller_task2]: Distance: 6.00 m | Y: 0.400 m | Obstacle: 1.61 m | State: CHANGE_RIGHT
+[obstacle_detection.py-10] [INFO] [1797183248.016090896] [obstacle_detection]: PATH CLEAR
+[controller_task2.py-12] [INFO] [1797183249.752993456] [controller_task2]: Distance: 7.00 m | Y: 0.054 m | Obstacle: inf m | State: CHANGE_RIGHT
+[decision_making.py-11] [INFO] [1797183250.361172349] [decision_making]: CHANGE_RIGHT --> FOLLOW_RIGHT_FINAL
+[controller_task2.py-12] [INFO] [1797183250.372438307] [controller_task2]: Navigation State: FOLLOW_RIGHT_FINAL
+[controller_task2.py-12] [INFO] [1797183251.512215649] [controller_task2]: Distance: 8.01 m | Y: -0.009 m | Obstacle: inf m | State: FOLLOW_RIGHT_FINAL
+[controller_task2.py-12] [INFO] [1797183251.672228146] [controller_task2]: FINAL APPROACH: Vision + Odom + IMU
+[controller_task2.py-12] [INFO] [1797183251.672632003] [controller_task2]: FINAL: Camera lane correction active
+[controller_task2.py-12] [INFO] [1797183253.173949072] [controller_task2]: Distance: 9.01 m | Y: -0.000 m | Obstacle: inf m | State: FOLLOW_RIGHT_FINAL
+[controller_task2.py-12] [INFO] [1797183253.632463396] [controller_task2]: FINAL: Holding estimated lane center 0.0017 m
+[decision_making.py-11] [INFO] [1797183254.720868969] [decision_making]: FOLLOW_RIGHT_FINAL --> FINISHED
+[controller_task2.py-12] [INFO] [1797183254.732128390] [controller_task2]: Navigation State: FINISHED
+[controller_task2.py-12] [INFO] [1797183254.732405944] [controller_task2]: TASK 2 COMPLETED
+[controller_task2.py-12] [INFO] [1797183254.732652651] [controller_task2]: Execution time: 17.50 s
+[obstacle_detection.py-10] [INFO] [1797183257.566888847] [obstacle_detection]: SENSOR NOT READY
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [controller_task2.py-12]: sending signal 'SIGINT' to process[controller_task2.py-12]
+[INFO] [decision_making.py-11]: sending signal 'SIGINT' to process[decision_making.py-11]
+[INFO] [obstacle_detection.py-10]: sending signal 'SIGINT' to process[obstacle_detection.py-10]
+[INFO] [environment_representation.py-9]: sending signal 'SIGINT' to process[environment_representation.py-9]
+[INFO] [esp32_vision_node.py-8]: sending signal 'SIGINT' to process[esp32_vision_node.py-8]
+[INFO] [robot_driver.py-7]: sending signal 'SIGINT' to process[robot_driver.py-7]
+[INFO] [localization.py-6]: sending signal 'SIGINT' to process[localization.py-6]
+[INFO] [ultrasonic_converter.py-4]: sending signal 'SIGINT' to process[ultrasonic_converter.py-4]
+[INFO] [parameter_bridge-3]: sending signal 'SIGINT' to process[parameter_bridge-3]
+[INFO] [robot_state_publisher-2]: sending signal 'SIGINT' to process[robot_state_publisher-2]
+[INFO] [gz-1]: sending signal 'SIGINT' to process[gz-1]
+[parameter_bridge-3] [INFO] [1797183257.714195005] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[robot_state_publisher-2] [INFO] [1797183257.715208801] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [parameter_bridge-3]: process has finished cleanly [pid 62980]
+[INFO] [robot_state_publisher-2]: process has finished cleanly [pid 62979]
+[INFO] [gz-1]: process has finished cleanly [pid 62978]
+[INFO] [controller_task2.py-12]: process has finished cleanly [pid 63425]
+[INFO] [obstacle_detection.py-10]: process has finished cleanly [pid 63258]
+[INFO] [environment_representation.py-9]: process has finished cleanly [pid 63257]
+[INFO] [robot_driver.py-7]: process has finished cleanly [pid 63188]
+[INFO] [decision_making.py-11]: process has finished cleanly [pid 63384]
+[INFO] [ultrasonic_converter.py-4]: process has finished cleanly [pid 62981]
+[INFO] [localization.py-6]: process has finished cleanly [pid 63187]
+[INFO] [esp32_vision_node.py-8]: process has finished cleanly [pid 63256]

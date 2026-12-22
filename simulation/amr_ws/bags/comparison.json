@@ -1,0 +1,117 @@
+{
+  "bags/task1_clean": {
+    "recorded": {
+      "samples": 795,
+      "position_rmse_m": 0.0009604039387031597,
+      "peak_m": 0.0009804073504292138,
+      "yaw_rmse_rad": 1.8043556874899795e-07
+    },
+    "replayed": {
+      "samples": 795,
+      "position_rmse_m": 0.0009604039387037851,
+      "peak_m": 0.0009804073504292138,
+      "yaw_rmse_rad": 1.804355687491396e-07
+    },
+    "matched_transforms": 1089,
+    "topics": {
+      "/tf_static": 2,
+      "/evaluation/truth": 1363,
+      "/odom": 1154,
+      "/tf": 2705,
+      "/imu": 2307,
+      "/odometry/filtered": 1089
+    }
+  },
+  "bags/task1_noisy": {
+    "recorded": {
+      "samples": 795,
+      "position_rmse_m": 0.018076721427547078,
+      "peak_m": 0.03958904229328488,
+      "yaw_rmse_rad": 0.0047516451262020224
+    },
+    "replayed": {
+      "samples": 795,
+      "position_rmse_m": 0.01811101630594139,
+      "peak_m": 0.039652021670878154,
+      "yaw_rmse_rad": 0.004756827162966635
+    },
+    "matched_transforms": 940,
+    "topics": {
+      "/tf_static": 2,
+      "/evaluation/truth": 1364,
+      "/tf": 2557,
+      "/odom": 1155,
+      "/imu": 2309,
+      "/odometry/filtered": 940
+    }
+  },
+  "bags/task2_clean": {
+    "recorded": {
+      "samples": 860,
+      "position_rmse_m": 0.014263541837516642,
+      "peak_m": 0.0231457260672445,
+      "yaw_rmse_rad": 0.00010984703837518336
+    },
+    "replayed": {
+      "samples": 860,
+      "position_rmse_m": 0.014263541837516172,
+      "peak_m": 0.02314572606724272,
+      "yaw_rmse_rad": 0.00010984703837514038
+    },
+    "matched_transforms": 1105,
+    "topics": {
+      "/tf_static": 2,
+      "/evaluation/truth": 1541,
+      "/odom": 1308,
+      "/tf": 2928,
+      "/imu": 2607,
+      "/odometry/filtered": 1109
+    }
+  },
+  "bags/task2_noisy": {
+    "recorded": {
+      "samples": 856,
+      "position_rmse_m": 0.008998956956443893,
+      "peak_m": 0.016737393955457026,
+      "yaw_rmse_rad": 0.0019192156092179137
+    },
+    "replayed": {
+      "samples": 856,
+      "position_rmse_m": 0.00912534428614845,
+      "peak_m": 0.016982976613005674,
+      "yaw_rmse_rad": 0.001940516861546809
+    },
+    "matched_transforms": 1236,
+    "topics": {
+      "/tf_static": 2,
+      "/evaluation/truth": 1539,
+      "/imu": 2607,
+      "/tf": 3061,
+      "/odom": 1303,
+      "/odometry/filtered": 1236
+    }
+  },
+  "bags/task2_clean_repeat": {
+    "recorded": {
+      "samples": 854,
+      "position_rmse_m": 0.000628937280927739,
+      "peak_m": 0.0012259041320016038,
+      "yaw_rmse_rad": 5.361383030625634e-05
+    },
+    "replayed": {
+      "samples": 854,
+      "position_rmse_m": 0.0006289372809283344,
+      "peak_m": 0.0012259041320024987,
+      "yaw_rmse_rad": 5.3613830306251254e-05
+    },
+    "matched_transforms": 1074,
+    "topics": {
+      "/tf_static": 2,
+      "/imu": 2606,
+      "/evaluation/truth": 1538,
+      "/odom": 1304,
+      "/tf": 2900,
+      "/odometry/filtered": 1074
+    }
+  }
+}

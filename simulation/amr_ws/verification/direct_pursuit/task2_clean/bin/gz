@@ -1,0 +1,2 @@
+#!/bin/bash
+exec "/opt/ros/jazzy/opt/gz_tools_vendor/bin/gz" sim -s --headless-rendering "${@:2}"

@@ -1,0 +1,71 @@
+{
+  "verification/pid_pursuit/task1_clean/bag": {
+    "recorded": {
+      "samples": 794,
+      "position_rmse_m": 7.371811606051979e-06,
+      "peak_m": 7.033703950739876e-05,
+      "yaw_rmse_rad": 5.406296151052209e-08
+    },
+    "replayed": {
+      "samples": 794,
+      "position_rmse_m": 7.371838553477491e-06,
+      "peak_m": 7.033709770564777e-05,
+      "yaw_rmse_rad": 4.788483862488833e-08
+    },
+    "matched_transforms": 1091,
+    "topics": {
+      "/tf_static": 2,
+      "/evaluation/truth": 1365,
+      "/imu": 2314,
+      "/odom": 1157,
+      "/tf": 2711,
+      "/odometry/filtered": 1091
+    }
+  },
+  "verification/pid_pursuit/task2_clean/bag": {
+    "recorded": {
+      "samples": 856,
+      "position_rmse_m": 0.00027932119102336343,
+      "peak_m": 0.0008426074769418172,
+      "yaw_rmse_rad": 7.901832828815814e-05
+    },
+    "replayed": {
+      "samples": 856,
+      "position_rmse_m": 0.00027932119102312485,
+      "peak_m": 0.0008426074769418178,
+      "yaw_rmse_rad": 7.901832828812552e-05
+    },
+    "matched_transforms": 1092,
+    "topics": {
+      "/tf_static": 2,
+      "/imu": 2583,
+      "/evaluation/truth": 1536,
+      "/odom": 1298,
+      "/tf": 2895,
+      "/odometry/filtered": 1100
+    }
+  },
+  "verification/pid_pursuit/task2_noisy/bag": {
+    "recorded": {
+      "samples": 859,
+      "position_rmse_m": 0.008714287095280078,
+      "peak_m": 0.017338612651488956,
+      "yaw_rmse_rad": 0.0026940328148027906
+    },
+    "replayed": {
+      "samples": 859,
+      "position_rmse_m": 0.008388713028374758,
+      "peak_m": 0.01662273549392748,
+      "yaw_rmse_rad": 0.002651246704990597
+    },
+    "matched_transforms": 1276,
+    "topics": {
+      "/tf_static": 2,
+      "/evaluation/truth": 1599,
+      "/imu": 2687,
+      "/tf": 3158,
+      "/odom": 1350,
+      "/odometry/filtered": 1284
+    }
+  }
+}

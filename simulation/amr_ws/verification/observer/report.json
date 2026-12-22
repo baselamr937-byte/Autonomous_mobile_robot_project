@@ -1,0 +1,133 @@
+{
+  "task": "task2",
+  "finish_verified": true,
+  "gt_final_world_pose": [
+    10.0376,
+    -0.2098,
+    -0.0088
+  ],
+  "gt_progress_m": 9.8876,
+  "max_abs_lat_task1_gt_m": null,
+  "outer_tape_touches": 0,
+  "middle_tape_touches_following": 0,
+  "min_outer_tape_margin_m": 0.0423,
+  "min_obs1_clearance_m": 0.131,
+  "min_obs2_clearance_m": 0.1437,
+  "localization": {
+    "samples": 856,
+    "position_rmse_m": 0.012463581185002208,
+    "peak_m": 0.024197768600263826,
+    "yaw_rmse_rad": 0.0026165257270238797
+  },
+  "max_localization_error_m": 0.024197768600263826,
+  "max_wheel_cmd_rad_s": 19.2,
+  "vision_fps": 25.07,
+  "proc_ms_mean": 24.07,
+  "proc_ms_p95": 49.53,
+  "state_history": [
+    {
+      "state": "FOLLOW_RIGHT",
+      "progress_m": 0.0,
+      "world_y_m": -0.2,
+      "detected": false,
+      "range_m": 3.591719388961792
+    },
+    {
+      "state": "CHANGE_LEFT",
+      "progress_m": 1.942,
+      "world_y_m": -0.1998,
+      "detected": true,
+      "range_m": 1.668886423110962
+    },
+    {
+      "state": "FOLLOW_LEFT",
+      "progress_m": 3.148,
+      "world_y_m": 0.1894,
+      "detected": false,
+      "range_m": null
+    },
+    {
+      "state": "CHANGE_RIGHT",
+      "progress_m": 5.932,
+      "world_y_m": 0.1989,
+      "detected": true,
+      "range_m": 1.6923274993896484
+    },
+    {
+      "state": "FOLLOW_RIGHT_FINAL",
+      "progress_m": 7.136,
+      "world_y_m": -0.2053,
+      "detected": false,
+      "range_m": null
+    },
+    {
+      "state": "FINISHED",
+      "progress_m": 9.873,
+      "world_y_m": -0.2096,
+      "detected": false,
+      "range_m": null
+    }
+  ],
+  "vision_by_state": {
+    "FOLLOW_RIGHT": {
+      "valid": 73,
+      "total": 73,
+      "pct": 100.0,
+      "modes": {
+        "dual_verified": 73
+      }
+    },
+    "CHANGE_LEFT": {
+      "valid": 13,
+      "total": 59,
+      "pct": 22.03,
+      "modes": {
+        "far_override": 7,
+        "far_only": 6,
+        "none": 46
+      }
+    },
+    "FOLLOW_LEFT": {
+      "valid": 108,
+      "total": 111,
+      "pct": 97.3,
+      "modes": {
+        "none": 3,
+        "near_fallback": 11,
+        "dual_verified": 97
+      }
+    },
+    "CHANGE_RIGHT": {
+      "valid": 15,
+      "total": 62,
+      "pct": 24.19,
+      "modes": {
+        "dual_verified": 1,
+        "far_override": 8,
+        "far_only": 6,
+        "none": 47
+      }
+    },
+    "FOLLOW_RIGHT_FINAL": {
+      "valid": 106,
+      "total": 140,
+      "pct": 75.71,
+      "modes": {
+        "near_fallback": 56,
+        "dual_verified": 50,
+        "none": 34
+      }
+    }
+  },
+  "topic_counts": {
+    "gt_pose": 1591,
+    "odom_filtered": 1252,
+    "path": 174,
+    "obs_detected": 500,
+    "markers": 250,
+    "env_state": 250,
+    "obs_dist": 500,
+    "vision_lane": 625,
+    "wheel_cmd": 1152
+  }
+}

@@ -1,0 +1,17 @@
+[INFO] [1797177178.156785148] [controller]: Task 1 Autonomous Controller Started
+[INFO] [1797177180.807737385] [controller]: Autonomous motion started
+[INFO] [1797177180.808212909] [controller]: Distance: 0.00 m | Remaining: 9.90 m | Lateral: 0.0000 m
+[INFO] [1797177182.668034451] [controller]: Distance: 1.01 m | Remaining: 8.89 m | Lateral: 0.0007 m
+[INFO] [1797177184.268364243] [controller]: Distance: 2.00 m | Remaining: 7.90 m | Lateral: 0.0010 m
+[INFO] [1797177185.888335633] [controller]: Distance: 3.01 m | Remaining: 6.89 m | Lateral: 0.0011 m
+[INFO] [1797177187.528680830] [controller]: Distance: 4.01 m | Remaining: 5.89 m | Lateral: 0.0012 m
+[INFO] [1797177189.128129463] [controller]: Distance: 5.00 m | Remaining: 4.90 m | Lateral: 0.0012 m
+[INFO] [1797177190.748343120] [controller]: Distance: 6.01 m | Remaining: 3.89 m | Lateral: 0.0013 m
+[INFO] [1797177192.368401859] [controller]: Distance: 7.01 m | Remaining: 2.89 m | Lateral: 0.0013 m
+[INFO] [1797177193.968053941] [controller]: Distance: 8.00 m | Remaining: 1.90 m | Lateral: 0.0013 m
+[INFO] [1797177195.608269829] [controller]: Distance: 9.02 m | Remaining: 0.88 m | Lateral: 0.0013 m
+[INFO] [1797177196.087953531] [controller]: Final approach using Odometry and IMU
+[INFO] [1797177197.127827726] [controller]: TASK 1 COMPLETED
+[INFO] [1797177197.128099117] [controller]: Distance: 9.891 m
+[INFO] [1797177197.128335145] [controller]: Max lateral deviation: 0.0013 m
+[INFO] [1797177197.128585202] [controller]: Execution time: 16.32 s

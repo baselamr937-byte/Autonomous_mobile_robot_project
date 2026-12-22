@@ -1,0 +1,23 @@
+[INFO] [1797177108.057026430] [controller_task2]: Task 2 Autonomous Controller Started
+[INFO] [1797177108.466948005] [controller_task2]: Navigation State: FOLLOW_RIGHT
+[INFO] [1797177108.468143637] [controller_task2]: Autonomous motion started
+[INFO] [1797177108.470538406] [controller_task2]: Distance: 0.00 m | Y: -0.000 m | Obstacle: 3.59 m | State: FOLLOW_RIGHT
+[INFO] [1797177110.866127641] [controller_task2]: Distance: 1.01 m | Y: 0.000 m | Obstacle: 2.59 m | State: FOLLOW_RIGHT
+[INFO] [1797177112.386076860] [controller_task2]: Navigation State: CHANGE_LEFT
+[INFO] [1797177112.505996388] [controller_task2]: Distance: 2.01 m | Y: 0.001 m | Obstacle: 1.65 m | State: CHANGE_LEFT
+[INFO] [1797177114.585600433] [controller_task2]: Distance: 3.00 m | Y: 0.388 m | Obstacle: inf m | State: CHANGE_LEFT
+[INFO] [1797177114.845975266] [controller_task2]: Navigation State: FOLLOW_LEFT
+[INFO] [1797177116.306348384] [controller_task2]: Distance: 4.01 m | Y: 0.399 m | Obstacle: 3.62 m | State: FOLLOW_LEFT
+[INFO] [1797177117.946254127] [controller_task2]: Distance: 5.01 m | Y: 0.400 m | Obstacle: 2.60 m | State: FOLLOW_LEFT
+[INFO] [1797177119.426740772] [controller_task2]: Navigation State: CHANGE_RIGHT
+[INFO] [1797177119.565703818] [controller_task2]: Distance: 6.01 m | Y: 0.399 m | Obstacle: 1.62 m | State: CHANGE_RIGHT
+[INFO] [1797177121.646770094] [controller_task2]: Distance: 7.01 m | Y: 0.011 m | Obstacle: inf m | State: CHANGE_RIGHT
+[INFO] [1797177121.886214390] [controller_task2]: Navigation State: FOLLOW_RIGHT_FINAL
+[INFO] [1797177122.385914213] [controller_task2]: FINAL APPROACH: Vision + Odom + IMU
+[INFO] [1797177122.386495736] [controller_task2]: FINAL: Camera lane correction active
+[INFO] [1797177123.385615927] [controller_task2]: Distance: 8.01 m | Y: 0.002 m | Obstacle: inf m | State: FOLLOW_RIGHT_FINAL
+[INFO] [1797177125.045675913] [controller_task2]: Distance: 9.00 m | Y: 0.000 m | Obstacle: inf m | State: FOLLOW_RIGHT_FINAL
+[INFO] [1797177125.505498951] [controller_task2]: FINAL: Holding estimated lane center 0.0007 m
+[INFO] [1797177126.625545473] [controller_task2]: Navigation State: FINISHED
+[INFO] [1797177126.625882599] [controller_task2]: TASK 2 COMPLETED
+[INFO] [1797177126.626222527] [controller_task2]: Execution time: 18.16 s

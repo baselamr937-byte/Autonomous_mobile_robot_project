@@ -1,0 +1,166 @@
+Completed at wall t=33s
+=== COMPLETED=1 ===
+[robot_driver.py-8] [INFO] [1797179217.545830540] [robot_driver]: Robot Driver Started (L=0.248 m, r=0.0325 m, max_wheel=21.0 rad/s)
+[obstacle_detection.py-11] [INFO] [1797179218.145504159] [obstacle_detection]: Obstacle Detection Started
+[environment_representation.py-10] [INFO] [1797179218.199389343] [environment_representation]: Environment Representation Node Started
+[obstacle_detection.py-11] [INFO] [1797179218.237447110] [obstacle_detection]: PATH CLEAR
+[decision_making.py-12] [INFO] [1797179220.052384082] [decision_making]: Decision Making FSM Started
+[controller_task2.py-13] [INFO] [1797179224.485449557] [controller_task2]: Navigation State: FOLLOW_RIGHT
+[controller_task2.py-13] [INFO] [1797179224.485752367] [controller_task2]: Autonomous motion started
+[controller_task2.py-13] [INFO] [1797179224.486295378] [controller_task2]: Distance: 0.00 m | Y: -0.000 m | Obstacle: 3.59 m | State: FOLLOW_RIGHT
+[controller_task2.py-13] [INFO] [1797179226.325612239] [controller_task2]: Distance: 1.01 m | Y: 0.000 m | Obstacle: 2.64 m | State: FOLLOW_RIGHT
+[obstacle_detection.py-11] [INFO] [1797179227.787763342] [obstacle_detection]: OBSTACLE DETECTED: 1.699 m
+[controller_task2.py-13] [INFO] [1797179227.805356514] [controller_task2]: Navigation State: CHANGE_LEFT
+[controller_task2.py-13] [INFO] [1797179227.945636005] [controller_task2]: Distance: 2.00 m | Y: 0.004 m | Obstacle: 1.62 m | State: CHANGE_LEFT
+[obstacle_detection.py-11] [INFO] [1797179228.237673419] [obstacle_detection]: PATH CLEAR
+[controller_task2.py-13] [INFO] [1797179230.025637416] [controller_task2]: Distance: 3.01 m | Y: 0.393 m | Obstacle: inf m | State: CHANGE_LEFT
+[controller_task2.py-13] [INFO] [1797179230.265602717] [controller_task2]: Navigation State: FOLLOW_LEFT
+[controller_task2.py-13] [INFO] [1797179231.705585797] [controller_task2]: Distance: 4.00 m | Y: 0.410 m | Obstacle: 3.63 m | State: FOLLOW_LEFT
+[controller_task2.py-13] [INFO] [1797179233.325738961] [controller_task2]: Distance: 5.01 m | Y: 0.405 m | Obstacle: 2.65 m | State: FOLLOW_LEFT
+[obstacle_detection.py-11] [INFO] [1797179234.837480591] [obstacle_detection]: OBSTACLE DETECTED: 1.666 m
+[controller_task2.py-13] [INFO] [1797179234.845791494] [controller_task2]: Navigation State: CHANGE_RIGHT
+[controller_task2.py-13] [INFO] [1797179234.946409761] [controller_task2]: Distance: 6.01 m | Y: 0.403 m | Obstacle: 1.63 m | State: CHANGE_RIGHT
+[obstacle_detection.py-11] [INFO] [1797179235.287926947] [obstacle_detection]: PATH CLEAR
+[controller_task2.py-13] [INFO] [1797179237.106217394] [controller_task2]: Distance: 7.01 m | Y: 0.012 m | Obstacle: inf m | State: CHANGE_RIGHT
+[controller_task2.py-13] [INFO] [1797179237.405347011] [controller_task2]: Navigation State: FOLLOW_RIGHT_FINAL
+[controller_task2.py-13] [INFO] [1797179237.825665599] [controller_task2]: FINAL: Camera lane correction active
+[controller_task2.py-13] [INFO] [1797179238.825629703] [controller_task2]: Distance: 8.01 m | Y: -0.007 m | Obstacle: inf m | State: FOLLOW_RIGHT_FINAL
+[controller_task2.py-13] [INFO] [1797179240.485869648] [controller_task2]: Distance: 9.01 m | Y: 0.007 m | Obstacle: inf m | State: FOLLOW_RIGHT_FINAL
+[controller_task2.py-13] [INFO] [1797179240.986278647] [controller_task2]: FINAL: Holding estimated lane center 0.0128 m
+[controller_task2.py-13] [INFO] [1797179242.025803258] [controller_task2]: Navigation State: FINISHED
+[controller_task2.py-13] [INFO] [1797179242.026254472] [controller_task2]: TASK 2 COMPLETED
+[controller_task2.py-13] [INFO] [1797179242.026700231] [controller_task2]: Execution time: 17.54 s
+=== GROUND-TRUTH AUDIT ===
+{
+  "task": "task2",
+  "finish_verified": true,
+  "gt_final_world_pose": [
+    10.0406,
+    -0.1973,
+    0.0022
+  ],
+  "gt_progress_m": 9.8906,
+  "max_abs_lat_task1_gt_m": null,
+  "outer_tape_touches": 0,
+  "middle_tape_touches_following": 0,
+  "min_outer_tape_margin_m": 0.0351,
+  "min_obs1_clearance_m": 0.1439,
+  "min_obs2_clearance_m": 0.15,
+  "localization": {
+    "samples": 859,
+    "position_rmse_m": 0.008714287095280037,
+    "peak_m": 0.017338612651488956,
+    "yaw_rmse_rad": 0.002694032814802771
+  },
+  "max_localization_error_m": 0.017338612651488956,
+  "max_wheel_cmd_rad_s": 19.65,
+  "vision_fps": 28.87,
+  "proc_ms_mean": 17.13,
+  "proc_ms_p95": 24.32,
+  "state_history": [
+    {
+      "state": "FOLLOW_RIGHT",
+      "progress_m": 0.0,
+      "world_y_m": -0.2,
+      "detected": false,
+      "range_m": 3.591719388961792
+    },
+    {
+      "state": "CHANGE_LEFT",
+      "progress_m": 1.916,
+      "world_y_m": -0.1999,
+      "detected": true,
+      "range_m": 1.6989517211914062
+    },
+    {
+      "state": "FOLLOW_LEFT",
+      "progress_m": 3.125,
+      "world_y_m": 0.201,
+      "detected": false,
+      "range_m": null
+    },
+    {
+      "state": "CHANGE_RIGHT",
+      "progress_m": 5.941,
+      "world_y_m": 0.2,
+      "detected": true,
+      "range_m": 1.6656466722488403
+    },
+    {
+      "state": "FOLLOW_RIGHT_FINAL",
+      "progress_m": 7.144,
+      "world_y_m": -0.2089,
+      "detected": false,
+      "range_m": null
+    },
+    {
+      "state": "FINISHED",
+      "progress_m": 9.875,
+      "world_y_m": -0.1973,
+      "detected": false,
+      "range_m": null
+    }
+  ],
+  "vision_by_state": {
+    "FOLLOW_RIGHT": {
+      "valid": 93,
+      "total": 93,
+      "pct": 100.0,
+      "modes": {
+        "dual_verified": 93
+      }
+    },
+    "CHANGE_LEFT": {
+      "valid": 18,
+      "total": 71,
+      "pct": 25.35,
+      "modes": {
+        "dual_verified": 1,
+        "far_override": 8,
+        "far_only": 9,
+        "none": 53
+      }
+    },
+    "FOLLOW_LEFT": {
+      "valid": 133,
+      "total": 134,
+      "pct": 99.25,
+      "modes": {
+        "none": 1,
+        "near_fallback": 13,
+        "dual_verified": 120
+      }
+    },
+    "CHANGE_RIGHT": {
+      "valid": 19,
+      "total": 75,
+      "pct": 25.33,
+      "modes": {
+        "far_override": 9,
+        "far_only": 10,
+        "none": 56
+      }
+    },
+    "FOLLOW_RIGHT_FINAL": {
+      "valid": 98,
+      "total": 129,
+      "pct": 75.97,
+      "modes": {
+        "near_fallback": 53,
+        "dual_verified": 45,
+        "none": 31
+      }
+    }
+  },
+  "topic_counts": {
+    "gt_pose": 1599,
+    "wheel_cmd": 1289,
+    "odom_filtered": 1289,
+    "path": 173,
+    "obs_detected": 506,
+    "obs_dist": 504,
+    "markers": 252,
+    "env_state": 252,
+    "vision_lane": 652
+  }
+}

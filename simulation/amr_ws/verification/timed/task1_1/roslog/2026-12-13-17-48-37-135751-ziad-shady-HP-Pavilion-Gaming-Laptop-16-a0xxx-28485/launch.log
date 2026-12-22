@@ -1,0 +1,32 @@
+1797176917.1364973 [INFO] [launch]: All log files can be found below /home/ziad-shady/Documents/Codex/2026-12-13/ok-i-installed-chatgpt-in-linux/outputs/amr_ws/verification/timed/task1_1/roslog/2026-12-13-17-48-37-135751-ziad-shady-HP-Pavilion-Gaming-Laptop-16-a0xxx-28485
+1797176917.1366110 [INFO] [launch]: Default logging verbosity is set to INFO
+1797176917.2004690 [INFO] [gz-1]: process started with pid [28512]
+1797176917.2005737 [INFO] [robot_state_publisher-2]: process started with pid [28513]
+1797176917.2006269 [INFO] [parameter_bridge-3]: process started with pid [28514]
+1797176917.2006636 [INFO] [ultrasonic_converter.py-4]: process started with pid [28515]
+1797176922.2072237 [INFO] [create-5]: process started with pid [28622]
+1797176922.5575278 [INFO] [create-5]: process has finished cleanly [pid 28622]
+1797176923.7080753 [INFO] [localization.py-6]: process started with pid [28717]
+1797176923.7088299 [INFO] [robot_driver.py-7]: process started with pid [28718]
+1797176924.2041628 [INFO] [esp32_vision_node.py-8]: process started with pid [28785]
+1797176924.2042608 [INFO] [environment_representation.py-9]: process started with pid [28786]
+1797176927.2045038 [INFO] [controller_task1.py-10]: process started with pid [28911]
+1797176948.5136406 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1797176948.5202854 [INFO] [controller_task1.py-10]: sending signal 'SIGINT' to process[controller_task1.py-10]
+1797176948.5223591 [INFO] [environment_representation.py-9]: sending signal 'SIGINT' to process[environment_representation.py-9]
+1797176948.5242033 [INFO] [esp32_vision_node.py-8]: sending signal 'SIGINT' to process[esp32_vision_node.py-8]
+1797176948.5259352 [INFO] [robot_driver.py-7]: sending signal 'SIGINT' to process[robot_driver.py-7]
+1797176948.5266545 [INFO] [localization.py-6]: sending signal 'SIGINT' to process[localization.py-6]
+1797176948.5271726 [INFO] [ultrasonic_converter.py-4]: sending signal 'SIGINT' to process[ultrasonic_converter.py-4]
+1797176948.5276487 [INFO] [parameter_bridge-3]: sending signal 'SIGINT' to process[parameter_bridge-3]
+1797176948.5281382 [INFO] [robot_state_publisher-2]: sending signal 'SIGINT' to process[robot_state_publisher-2]
+1797176948.5285826 [INFO] [gz-1]: sending signal 'SIGINT' to process[gz-1]
+1797176948.5298774 [ERROR] [robot_state_publisher-2]: process has died [pid 28513, exit code -2, cmd '/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args --params-file /tmp/launch_params_oubuqx05'].
+1797176948.5325978 [ERROR] [robot_driver.py-7]: process has died [pid 28718, exit code -2, cmd '/home/ziad-shady/Documents/Codex/2026-12-13/ok-i-installed-chatgpt-in-linux/outputs/amr_ws/install/amr_description/lib/amr_description/robot_driver.py --ros-args'].
+1797176948.6212168 [INFO] [parameter_bridge-3]: process has finished cleanly [pid 28514]
+1797176948.6383624 [INFO] [gz-1]: process has finished cleanly [pid 28512]
+1797176948.6575079 [INFO] [controller_task1.py-10]: process has finished cleanly [pid 28911]
+1797176948.6947064 [INFO] [environment_representation.py-9]: process has finished cleanly [pid 28786]
+1797176948.7077994 [INFO] [ultrasonic_converter.py-4]: process has finished cleanly [pid 28515]
+1797176948.7106869 [INFO] [localization.py-6]: process has finished cleanly [pid 28717]
+1797176948.7141750 [INFO] [esp32_vision_node.py-8]: process has finished cleanly [pid 28785]

@@ -1,0 +1,113 @@
+<?xml version="1.0" ?>
+<sdf version="1.9">
+
+  <world name="task1">
+
+    <gravity>0 0 -9.81</gravity>
+
+    <physics name="physics" type="ignored">
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1.0</real_time_factor>
+    </physics>
+
+    <plugin filename="gz-sim-physics-system"
+      name="gz::sim::systems::Physics"/>
+
+    <plugin filename="gz-sim-user-commands-system"
+      name="gz::sim::systems::UserCommands"/>
+
+    <plugin filename="gz-sim-scene-broadcaster-system"
+      name="gz::sim::systems::SceneBroadcaster"/>
+
+    <plugin filename="gz-sim-sensors-system"
+      name="gz::sim::systems::Sensors">
+      <render_engine>ogre2</render_engine>
+    </plugin>
+
+    <!-- Lighting -->
+    <light type="directional" name="sun">
+      <pose>0 0 10 0 0 0</pose>
+      <diffuse>0.9 0.9 0.9 1</diffuse>
+      <specular>0.2 0.2 0.2 1</specular>
+      <direction>-0.5 0.1 -0.9</direction>
+      <cast_shadows>true</cast_shadows>
+    </light>
+
+    <!-- Ground -->
+    <model name="ground">
+      <static>true</static>
+      <pose>5 0 -0.05 0 0 0</pose>
+
+      <link name="ground_link">
+
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>14 4 0.1</size>
+            </box>
+          </geometry>
+        </collision>
+
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>14 4 0.1</size>
+            </box>
+          </geometry>
+
+          <material>
+            <ambient>0.8 0.8 0.8 1</ambient>
+            <diffuse>0.8 0.8 0.8 1</diffuse>
+          </material>
+
+        </visual>
+      </link>
+    </model>
+
+    <!-- Left Black Tape -->
+    <model name="left_lane_line">
+      <static>true</static>
+      <pose>5 0.2 0.001 0 0 0</pose>
+
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>10 0.02 0.001</size>
+            </box>
+          </geometry>
+
+          <material>
+            <ambient>0.01 0.01 0.01 1</ambient>
+            <diffuse>0.01 0.01 0.01 1</diffuse>
+          </material>
+
+        </visual>
+      </link>
+    </model>
+
+    <!-- Right Black Tape -->
+    <model name="right_lane_line">
+      <static>true</static>
+      <pose>5 -0.2 0.001 0 0 0</pose>
+
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>10 0.02 0.001</size>
+            </box>
+          </geometry>
+
+          <material>
+            <ambient>0.01 0.01 0.01 1</ambient>
+            <diffuse>0.01 0.01 0.01 1</diffuse>
+          </material>
+
+        </visual>
+      </link>
+    </model>
+
+  <plugin filename="gz-sim-imu-system" name="gz::sim::systems::Imu"/>
+</world>
+</sdf>

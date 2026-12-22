@@ -1,0 +1,71 @@
+Completed at wall t=29s
+=== COMPLETED=1 ===
+[robot_driver.py-7] [INFO] [1797179185.384001082] [robot_driver]: Robot Driver Started (L=0.248 m, r=0.0325 m, max_wheel=21.0 rad/s)
+[environment_representation.py-9] [INFO] [1797179186.012378165] [environment_representation]: Environment Representation Node Started
+[controller_task1.py-10] [INFO] [1797179188.964771601] [controller]: Task 1 Autonomous Controller Started
+[controller_task1.py-10] [INFO] [1797179189.133480955] [controller]: Autonomous motion started
+[controller_task1.py-10] [INFO] [1797179189.133975439] [controller]: Distance: 0.00 m | Remaining: 9.90 m | Lateral: 0.0000 m
+[controller_task1.py-10] [INFO] [1797179190.975092194] [controller]: Distance: 1.01 m | Remaining: 8.89 m | Lateral: 0.0007 m
+[controller_task1.py-10] [INFO] [1797179192.573716879] [controller]: Distance: 2.00 m | Remaining: 7.90 m | Lateral: 0.0010 m
+[controller_task1.py-10] [INFO] [1797179194.194121653] [controller]: Distance: 3.01 m | Remaining: 6.89 m | Lateral: 0.0011 m
+[controller_task1.py-10] [INFO] [1797179195.794108935] [controller]: Distance: 4.00 m | Remaining: 5.90 m | Lateral: 0.0012 m
+[controller_task1.py-10] [INFO] [1797179197.414050977] [controller]: Distance: 5.01 m | Remaining: 4.89 m | Lateral: 0.0012 m
+[controller_task1.py-10] [INFO] [1797179199.033968990] [controller]: Distance: 6.01 m | Remaining: 3.89 m | Lateral: 0.0012 m
+[controller_task1.py-10] [INFO] [1797179200.634126375] [controller]: Distance: 7.00 m | Remaining: 2.90 m | Lateral: 0.0013 m
+[controller_task1.py-10] [INFO] [1797179202.274176793] [controller]: Distance: 8.01 m | Remaining: 1.89 m | Lateral: 0.0013 m
+[controller_task1.py-10] [INFO] [1797179203.893777575] [controller]: Distance: 9.01 m | Remaining: 0.89 m | Lateral: 0.0013 m
+[controller_task1.py-10] [INFO] [1797179204.313491923] [controller]: Final approach using Odometry and IMU
+[controller_task1.py-10] [INFO] [1797179205.433624330] [controller]: TASK 1 COMPLETED
+[controller_task1.py-10] [INFO] [1797179205.433897125] [controller]: Distance: 9.890 m
+[controller_task1.py-10] [INFO] [1797179205.434143901] [controller]: Max lateral deviation: 0.0013 m
+[controller_task1.py-10] [INFO] [1797179205.434394200] [controller]: Execution time: 16.30 s
+=== GROUND-TRUTH AUDIT ===
+{
+  "task": "task1",
+  "finish_verified": true,
+  "gt_final_world_pose": [
+    10.0498,
+    0.0008,
+    -0.0009
+  ],
+  "gt_progress_m": 9.8998,
+  "max_abs_lat_task1_gt_m": 0.0013,
+  "outer_tape_touches": 0,
+  "middle_tape_touches_following": 0,
+  "min_outer_tape_margin_m": 0.0507,
+  "min_obs1_clearance_m": null,
+  "min_obs2_clearance_m": null,
+  "localization": {
+    "samples": 794,
+    "position_rmse_m": 7.371811606018241e-06,
+    "peak_m": 7.033703950562245e-05,
+    "yaw_rmse_rad": 5.406296151053458e-08
+  },
+  "max_localization_error_m": 7.033703950562245e-05,
+  "max_wheel_cmd_rad_s": 19.08,
+  "vision_fps": 27.3,
+  "proc_ms_mean": 16.76,
+  "proc_ms_p95": 23.54,
+  "state_history": [],
+  "vision_by_state": {
+    "SINGLE": {
+      "valid": 416,
+      "total": 491,
+      "pct": 84.73,
+      "modes": {
+        "dual_single": 393,
+        "near_only": 23,
+        "none": 75
+      }
+    }
+  },
+  "topic_counts": {
+    "gt_pose": 1365,
+    "wheel_cmd": 1094,
+    "odom_filtered": 1091,
+    "path": 161,
+    "markers": 212,
+    "env_state": 212,
+    "vision_lane": 563
+  }
+}

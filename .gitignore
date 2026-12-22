@@ -1,0 +1,15 @@
+# ROS 2 colcon build artifacts
+simulation/amr_ws/build/
+simulation/amr_ws/install/
+simulation/amr_ws/log/
+
+# Python caches
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Local tooling / temporary Office lock files
+graphify-out/
+~$*.docx
+.DS_Store
+Thumbs.db

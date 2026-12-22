@@ -1,1 +1,42 @@
-sdss
+# MCT443s Design of Autonomous Systems — Autonomous Mobile Robot (AMR)
+
+**Ain Shams University — Faculty of Engineering (Mechatronics Engineering)**
+
+Complete ROS 2 Jazzy + Gazebo Harmonic simulation stack, perception, complementary localization, hybrid motion control, verification suite, and technical documentation for the **MCT443s Autonomous Mobile Robot** course project.
+
+## Repository Structure
+
+```text
+.
+├── MCT443s Design of Autonomous Systems Project v1.0.pdf   # Course project specification
+├── MCT443s_AMR_Technical_Report.docx                       # Full editable technical report (Sec. 9.1 & 9.2)
+├── TECHNICAL_REPORT.md                                     # Markdown technical summary
+├── camera calibration.pdf                                  # Printable OV3660 9x6 (18 mm) calibration board
+├── design.jpg / design_1.jpg                               # SolidWorks CAD assembly renders
+└── simulation/
+    └── amr_ws/                                             # ROS 2 Jazzy workspace
+        ├── README.md                                       # Detailed simulation & verification guide
+        ├── run.sh                                          # One-command GUI launcher (Gazebo + RViz2 / RQT)
+        ├── verify_simulation.sh                            # Headless end-to-end verification & tape-touch audit
+        ├── verify_series.sh                                # Multi-trial verification runner
+        ├── tools/                                          # Evaluation, replay, calibration & unit tests
+        ├── verification/                                   # Verified bags, reports, RViz & rqt_graph captures
+        └── src/amr_description/                            # ROS 2 package (URDF, meshes, worlds, launch, scripts)
+```
+
+## Quick Start (ROS 2 Jazzy + Gazebo Harmonic)
+
+```bash
+cd simulation/amr_ws
+source /opt/ros/jazzy/setup.bash
+colcon build --packages-select amr_description
+source install/local_setup.bash
+
+# Launch Task 2 (Obstacle Avoidance + Lane Switching) with RViz2
+bash run.sh task2 esp32 rviz
+
+# Or run headless automated verification (with optional noise:=true via 'noisy')
+bash verify_simulation.sh task2 esp32 186 clean "$PWD/verification/my_run/bag"
+```
+
+For full architecture details, sensor noise models, and experimental results, see [simulation/amr_ws/README.md](simulation/amr_ws/README.md) and `MCT443s_AMR_Technical_Report.docx`.

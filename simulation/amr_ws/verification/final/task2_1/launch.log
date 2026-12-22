@@ -1,0 +1,108 @@
+[INFO] [launch]: All log files can be found below /home/ziad-shady/Documents/Codex/2026-12-13/ok-i-installed-chatgpt-in-linux/outputs/amr_ws/verification/final/task2_1/roslog/2026-12-13-17-54-32-956755-ziad-shady-HP-Pavilion-Gaming-Laptop-16-a0xxx-36418
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gz-1]: process started with pid [36446]
+[INFO] [robot_state_publisher-2]: process started with pid [36447]
+[INFO] [parameter_bridge-3]: process started with pid [36448]
+[INFO] [ultrasonic_converter.py-4]: process started with pid [36449]
+[robot_state_publisher-2] [WARN] [1797177273.052440002] [kdl_parser]: The root link base_link has an inertia specified in the URDF, but KDL does not support a root link with an inertia.  As a workaround, you can add an extra dummy link to your URDF.
+[robot_state_publisher-2] [INFO] [1797177273.052508127] [robot_state_publisher]: Robot initialized
+[parameter_bridge-3] [INFO] [1797177273.076361202] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797177273.077573268] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797177273.078580417] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/tf (gz.msgs.Pose_V) -> /tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797177273.079465635] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/joint_states (gz.msgs.Model) -> /joint_states (sensor_msgs/msg/JointState)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797177273.080363984] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797177273.080948847] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/image_raw (gz.msgs.Image) -> /camera/image_raw (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797177273.081221450] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/camera_info (gz.msgs.CameraInfo) -> /camera/camera_info (sensor_msgs/msg/CameraInfo)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797177273.081536138] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/imu (gz.msgs.IMU) -> /imu (sensor_msgs/msg/Imu)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797177273.081819581] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/ultrasonic/scan (gz.msgs.LaserScan) -> /ultrasonic/scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[ultrasonic_converter.py-4] [INFO] [1797177273.360352967] [ultrasonic_converter]: Ultrasonic converter started
+[INFO] [create-5]: process started with pid [36582]
+[create-5] [INFO] [1797177278.270222672] [ros_gz_sim]: Entity creation successful.
+[INFO] [create-5]: process has finished cleanly [pid 36582]
+[gz-1] libEGL warning: pci id for fd 57: 10de:28a0, driver (null)
+[gz-1] 
+[gz-1] pci id for fd 59: 10de:28a0, driver (null)
+[gz-1] pci id for fd 60: 10de:28a0, driver (null)
+[gz-1] libEGL warning: egl: failed to create dri2 screen
+[gz-1] libEGL warning: pci id for fd 57: 10de:28a0, driver (null)
+[gz-1] 
+[gz-1] pci id for fd 59: 10de:28a0, driver (null)
+[gz-1] pci id for fd 60: 10de:28a0, driver (null)
+[gz-1] libEGL warning: egl: failed to create dri2 screen
+[gz-1] libEGL warning: pci id for fd 57: 10de:28a0, driver (null)
+[gz-1] 
+[INFO] [localization.py-6]: process started with pid [36679]
+[INFO] [robot_driver.py-7]: process started with pid [36680]
+[robot_driver.py-7] [INFO] [1797177279.897768067] [robot_driver]: Robot Driver Started (L=0.248 m, r=0.0325 m, max_wheel=21.0 rad/s)
+[localization.py-6] [INFO] [1797177280.015126489] [localization]: Started planar wheel and IMU EKF
+[INFO] [esp32_vision_node.py-8]: process started with pid [36748]
+[INFO] [environment_representation.py-9]: process started with pid [36749]
+[INFO] [obstacle_detection.py-10]: process started with pid [36750]
+[obstacle_detection.py-10] [INFO] [1797177280.461903028] [obstacle_detection]: Obstacle Detection Started
+[environment_representation.py-9] [INFO] [1797177280.496382858] [environment_representation]: Environment Representation Node Started
+[obstacle_detection.py-10] [INFO] [1797177280.504302749] [obstacle_detection]: SENSOR NOT READY
+[obstacle_detection.py-10] [INFO] [1797177280.554562683] [obstacle_detection]: PATH CLEAR
+[esp32_vision_node.py-8] [INFO] [1797177280.654253310] [esp32_vision_node]: ESP32 Dual-Lookahead Vision started (ROS source /camera/image_raw -> 320x240 JPEG Q=80, task=task2)
+[INFO] [decision_making.py-11]: process started with pid [36853]
+[decision_making.py-11] [INFO] [1797177282.415096109] [decision_making]: Decision Making FSM Started
+[parameter_bridge-3] [INFO] [1797177282.846691533] [ros_gz_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[decision_making.py-11] [INFO] [1797177283.184620953] [decision_making]: WAITING --> FOLLOW_RIGHT
+[INFO] [controller_task2.py-12]: process started with pid [36935]
+[controller_task2.py-12] [INFO] [1797177285.452493852] [controller_task2]: Task 2 Autonomous Controller Started
+[controller_task2.py-12] [INFO] [1797177285.643075994] [controller_task2]: Navigation State: FOLLOW_RIGHT
+[controller_task2.py-12] [INFO] [1797177285.643361628] [controller_task2]: Autonomous motion started
+[controller_task2.py-12] [INFO] [1797177285.643740316] [controller_task2]: Distance: 0.00 m | Y: -0.000 m | Obstacle: 3.59 m | State: FOLLOW_RIGHT
+[controller_task2.py-12] [INFO] [1797177288.683656330] [controller_task2]: Distance: 1.01 m | Y: 0.001 m | Obstacle: 2.64 m | State: FOLLOW_RIGHT
+[obstacle_detection.py-10] [INFO] [1797177290.204218176] [obstacle_detection]: OBSTACLE DETECTED: 1.660 m
+[decision_making.py-11] [INFO] [1797177290.224237821] [decision_making]: FOLLOW_RIGHT --> CHANGE_LEFT
+[controller_task2.py-12] [INFO] [1797177290.243505937] [controller_task2]: Navigation State: CHANGE_LEFT
+[controller_task2.py-12] [INFO] [1797177290.303382529] [controller_task2]: Distance: 2.00 m | Y: 0.001 m | Obstacle: 1.62 m | State: CHANGE_LEFT
+[obstacle_detection.py-10] [INFO] [1797177290.654215341] [obstacle_detection]: PATH CLEAR
+[controller_task2.py-12] [INFO] [1797177292.383439851] [controller_task2]: Distance: 3.00 m | Y: 0.385 m | Obstacle: inf m | State: CHANGE_LEFT
+[decision_making.py-11] [INFO] [1797177292.684766193] [decision_making]: CHANGE_LEFT --> FOLLOW_LEFT
+[controller_task2.py-12] [INFO] [1797177292.703443232] [controller_task2]: Navigation State: FOLLOW_LEFT
+[controller_task2.py-12] [INFO] [1797177294.123438699] [controller_task2]: Distance: 4.01 m | Y: 0.399 m | Obstacle: 3.59 m | State: FOLLOW_LEFT
+[controller_task2.py-12] [INFO] [1797177295.723939296] [controller_task2]: Distance: 5.00 m | Y: 0.400 m | Obstacle: 2.61 m | State: FOLLOW_LEFT
+[obstacle_detection.py-10] [INFO] [1797177297.254246450] [obstacle_detection]: OBSTACLE DETECTED: 1.670 m
+[decision_making.py-11] [INFO] [1797177297.264225151] [decision_making]: FOLLOW_LEFT --> CHANGE_RIGHT
+[controller_task2.py-12] [INFO] [1797177297.283196881] [controller_task2]: Navigation State: CHANGE_RIGHT
+[controller_task2.py-12] [INFO] [1797177297.363391771] [controller_task2]: Distance: 6.01 m | Y: 0.400 m | Obstacle: 1.59 m | State: CHANGE_RIGHT
+[obstacle_detection.py-10] [INFO] [1797177297.754630453] [obstacle_detection]: PATH CLEAR
+[controller_task2.py-12] [INFO] [1797177299.443327798] [controller_task2]: Distance: 7.00 m | Y: 0.014 m | Obstacle: inf m | State: CHANGE_RIGHT
+[decision_making.py-11] [INFO] [1797177299.724241193] [decision_making]: CHANGE_RIGHT --> FOLLOW_RIGHT_FINAL
+[controller_task2.py-12] [INFO] [1797177299.743112246] [controller_task2]: Navigation State: FOLLOW_RIGHT_FINAL
+[controller_task2.py-12] [INFO] [1797177300.164211404] [controller_task2]: FINAL APPROACH: Vision + Odom + IMU
+[controller_task2.py-12] [INFO] [1797177300.164998892] [controller_task2]: FINAL: Camera lane correction active
+[controller_task2.py-12] [INFO] [1797177301.163316865] [controller_task2]: Distance: 8.00 m | Y: 0.002 m | Obstacle: inf m | State: FOLLOW_RIGHT_FINAL
+[controller_task2.py-12] [INFO] [1797177302.843787981] [controller_task2]: Distance: 9.00 m | Y: 0.000 m | Obstacle: inf m | State: FOLLOW_RIGHT_FINAL
+[controller_task2.py-12] [INFO] [1797177303.363250971] [controller_task2]: FINAL: Holding estimated lane center 0.0008 m
+[decision_making.py-11] [INFO] [1797177304.424496810] [decision_making]: FOLLOW_RIGHT_FINAL --> FINISHED
+[controller_task2.py-12] [INFO] [1797177304.443430394] [controller_task2]: Navigation State: FINISHED
+[controller_task2.py-12] [INFO] [1797177304.443918101] [controller_task2]: TASK 2 COMPLETED
+[controller_task2.py-12] [INFO] [1797177304.444364219] [controller_task2]: Execution time: 18.80 s
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [controller_task2.py-12]: sending signal 'SIGINT' to process[controller_task2.py-12]
+[INFO] [decision_making.py-11]: sending signal 'SIGINT' to process[decision_making.py-11]
+[INFO] [obstacle_detection.py-10]: sending signal 'SIGINT' to process[obstacle_detection.py-10]
+[INFO] [environment_representation.py-9]: sending signal 'SIGINT' to process[environment_representation.py-9]
+[INFO] [esp32_vision_node.py-8]: sending signal 'SIGINT' to process[esp32_vision_node.py-8]
+[INFO] [robot_driver.py-7]: sending signal 'SIGINT' to process[robot_driver.py-7]
+[INFO] [localization.py-6]: sending signal 'SIGINT' to process[localization.py-6]
+[INFO] [ultrasonic_converter.py-4]: sending signal 'SIGINT' to process[ultrasonic_converter.py-4]
+[INFO] [parameter_bridge-3]: sending signal 'SIGINT' to process[parameter_bridge-3]
+[INFO] [robot_state_publisher-2]: sending signal 'SIGINT' to process[robot_state_publisher-2]
+[INFO] [gz-1]: sending signal 'SIGINT' to process[gz-1]
+[parameter_bridge-3] [INFO] [1797177307.174242583] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[robot_state_publisher-2] [INFO] [1797177307.174911546] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[obstacle_detection.py-10] [INFO] [1797177307.205948550] [obstacle_detection]: SENSOR NOT READY
+[INFO] [robot_state_publisher-2]: process has finished cleanly [pid 36447]
+[INFO] [parameter_bridge-3]: process has finished cleanly [pid 36448]
+[INFO] [gz-1]: process has finished cleanly [pid 36446]
+[INFO] [controller_task2.py-12]: process has finished cleanly [pid 36935]
+[INFO] [obstacle_detection.py-10]: process has finished cleanly [pid 36750]
+[INFO] [robot_driver.py-7]: process has finished cleanly [pid 36680]
+[INFO] [decision_making.py-11]: process has finished cleanly [pid 36853]
+[INFO] [ultrasonic_converter.py-4]: process has finished cleanly [pid 36449]
+[INFO] [localization.py-6]: process has finished cleanly [pid 36679]
+[INFO] [environment_representation.py-9]: process has finished cleanly [pid 36749]
+[INFO] [esp32_vision_node.py-8]: process has finished cleanly [pid 36748]

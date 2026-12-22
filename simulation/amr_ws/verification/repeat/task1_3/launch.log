@@ -1,0 +1,81 @@
+[INFO] [launch]: All log files can be found below /home/ziad-shady/Documents/Codex/2026-12-13/ok-i-installed-chatgpt-in-linux/outputs/amr_ws/verification/repeat/task1_3/roslog/2026-12-13-17-53-21-797145-ziad-shady-HP-Pavilion-Gaming-Laptop-16-a0xxx-34649
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gz-1]: process started with pid [34676]
+[INFO] [robot_state_publisher-2]: process started with pid [34677]
+[INFO] [parameter_bridge-3]: process started with pid [34678]
+[INFO] [ultrasonic_converter.py-4]: process started with pid [34679]
+[robot_state_publisher-2] [WARN] [1797177201.901215214] [kdl_parser]: The root link base_link has an inertia specified in the URDF, but KDL does not support a root link with an inertia.  As a workaround, you can add an extra dummy link to your URDF.
+[robot_state_publisher-2] [INFO] [1797177201.901284902] [robot_state_publisher]: Robot initialized
+[parameter_bridge-3] [INFO] [1797177201.908038411] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797177201.909270317] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797177201.910286751] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/tf (gz.msgs.Pose_V) -> /tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797177201.911184218] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/joint_states (gz.msgs.Model) -> /joint_states (sensor_msgs/msg/JointState)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797177201.912060154] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797177201.912639365] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/image_raw (gz.msgs.Image) -> /camera/image_raw (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797177201.912898458] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/camera_info (gz.msgs.CameraInfo) -> /camera/camera_info (sensor_msgs/msg/CameraInfo)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797177201.913235052] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/imu (gz.msgs.IMU) -> /imu (sensor_msgs/msg/Imu)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797177201.913493459] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/ultrasonic/scan (gz.msgs.LaserScan) -> /ultrasonic/scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[ultrasonic_converter.py-4] [INFO] [1797177202.212901298] [ultrasonic_converter]: Ultrasonic converter started
+[INFO] [create-5]: process started with pid [34797]
+[create-5] [INFO] [1797177207.112967370] [ros_gz_sim]: Entity creation successful.
+[INFO] [create-5]: process has finished cleanly [pid 34797]
+[gz-1] libEGL warning: pci id for fd 57: 10de:28a0, driver (null)
+[gz-1] 
+[gz-1] pci id for fd 59: 10de:28a0, driver (null)
+[gz-1] pci id for fd 60: 10de:28a0, driver (null)
+[gz-1] libEGL warning: egl: failed to create dri2 screen
+[gz-1] libEGL warning: pci id for fd 57: 10de:28a0, driver (null)
+[gz-1] 
+[gz-1] pci id for fd 59: 10de:28a0, driver (null)
+[gz-1] pci id for fd 60: 10de:28a0, driver (null)
+[gz-1] libEGL warning: egl: failed to create dri2 screen
+[gz-1] libEGL warning: pci id for fd 57: 10de:28a0, driver (null)
+[gz-1] 
+[INFO] [localization.py-6]: process started with pid [34899]
+[INFO] [robot_driver.py-7]: process started with pid [34900]
+[robot_driver.py-7] [INFO] [1797177208.737836151] [robot_driver]: Robot Driver Started (L=0.248 m, r=0.0325 m, max_wheel=21.0 rad/s)
+[parameter_bridge-3] [INFO] [1797177208.809950127] [ros_gz_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[localization.py-6] [INFO] [1797177208.844484958] [localization]: Started planar wheel and IMU EKF
+[INFO] [esp32_vision_node.py-8]: process started with pid [34967]
+[INFO] [environment_representation.py-9]: process started with pid [34968]
+[environment_representation.py-9] [INFO] [1797177209.321884874] [environment_representation]: Environment Representation Node Started
+[esp32_vision_node.py-8] [INFO] [1797177209.474841948] [esp32_vision_node]: ESP32 Dual-Lookahead Vision started (ROS source /camera/image_raw -> 320x240 JPEG Q=80, task=task1)
+[INFO] [controller_task1.py-10]: process started with pid [35073]
+[controller_task1.py-10] [INFO] [1797177212.314213424] [controller]: Task 1 Autonomous Controller Started
+[controller_task1.py-10] [INFO] [1797177214.605539533] [controller]: Autonomous motion started
+[controller_task1.py-10] [INFO] [1797177214.606317722] [controller]: Distance: 0.00 m | Remaining: 9.90 m | Lateral: 0.0000 m
+[controller_task1.py-10] [INFO] [1797177216.446270777] [controller]: Distance: 1.01 m | Remaining: 8.89 m | Lateral: 0.0007 m
+[controller_task1.py-10] [INFO] [1797177218.065723391] [controller]: Distance: 2.01 m | Remaining: 7.89 m | Lateral: 0.0010 m
+[controller_task1.py-10] [INFO] [1797177219.685858674] [controller]: Distance: 3.00 m | Remaining: 6.90 m | Lateral: 0.0011 m
+[controller_task1.py-10] [INFO] [1797177221.306460274] [controller]: Distance: 4.01 m | Remaining: 5.89 m | Lateral: 0.0012 m
+[controller_task1.py-10] [INFO] [1797177222.945737240] [controller]: Distance: 5.01 m | Remaining: 4.89 m | Lateral: 0.0012 m
+[controller_task1.py-10] [INFO] [1797177224.565828498] [controller]: Distance: 6.00 m | Remaining: 3.90 m | Lateral: 0.0013 m
+[controller_task1.py-10] [INFO] [1797177226.185820959] [controller]: Distance: 7.01 m | Remaining: 2.89 m | Lateral: 0.0013 m
+[controller_task1.py-10] [INFO] [1797177227.785853771] [controller]: Distance: 8.00 m | Remaining: 1.90 m | Lateral: 0.0013 m
+[controller_task1.py-10] [INFO] [1797177229.425914399] [controller]: Distance: 9.00 m | Remaining: 0.90 m | Lateral: 0.0013 m
+[controller_task1.py-10] [INFO] [1797177229.925666807] [controller]: Final approach using Odometry and IMU
+[controller_task1.py-10] [INFO] [1797177230.985695145] [controller]: TASK 1 COMPLETED
+[controller_task1.py-10] [INFO] [1797177230.985977866] [controller]: Distance: 9.892 m
+[controller_task1.py-10] [INFO] [1797177230.986224639] [controller]: Max lateral deviation: 0.0013 m
+[controller_task1.py-10] [INFO] [1797177230.986478018] [controller]: Execution time: 16.38 s
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [controller_task1.py-10]: sending signal 'SIGINT' to process[controller_task1.py-10]
+[INFO] [environment_representation.py-9]: sending signal 'SIGINT' to process[environment_representation.py-9]
+[INFO] [esp32_vision_node.py-8]: sending signal 'SIGINT' to process[esp32_vision_node.py-8]
+[INFO] [robot_driver.py-7]: sending signal 'SIGINT' to process[robot_driver.py-7]
+[INFO] [localization.py-6]: sending signal 'SIGINT' to process[localization.py-6]
+[INFO] [ultrasonic_converter.py-4]: sending signal 'SIGINT' to process[ultrasonic_converter.py-4]
+[INFO] [parameter_bridge-3]: sending signal 'SIGINT' to process[parameter_bridge-3]
+[INFO] [robot_state_publisher-2]: sending signal 'SIGINT' to process[robot_state_publisher-2]
+[INFO] [gz-1]: sending signal 'SIGINT' to process[gz-1]
+[parameter_bridge-3] [INFO] [1797177233.981306695] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[robot_state_publisher-2] [INFO] [1797177233.983041496] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [robot_state_publisher-2]: process has finished cleanly [pid 34677]
+[INFO] [parameter_bridge-3]: process has finished cleanly [pid 34678]
+[INFO] [gz-1]: process has finished cleanly [pid 34676]
+[INFO] [ultrasonic_converter.py-4]: process has finished cleanly [pid 34679]
+[INFO] [robot_driver.py-7]: process has finished cleanly [pid 34900]
+[INFO] [controller_task1.py-10]: process has finished cleanly [pid 35073]
+[INFO] [localization.py-6]: process has finished cleanly [pid 34899]
+[INFO] [environment_representation.py-9]: process has finished cleanly [pid 34968]
+[INFO] [esp32_vision_node.py-8]: process has finished cleanly [pid 34967]

@@ -1,0 +1,49 @@
+{
+  "task": "task1",
+  "finish_verified": true,
+  "gt_final_world_pose": [
+    10.0519,
+    0.0008,
+    -0.0009
+  ],
+  "gt_progress_m": 9.9019,
+  "max_abs_lat_task1_gt_m": 0.0013,
+  "outer_tape_touches": 0,
+  "middle_tape_touches_following": 0,
+  "min_outer_tape_margin_m": 0.0507,
+  "min_obs1_clearance_m": null,
+  "min_obs2_clearance_m": null,
+  "localization": {
+    "samples": 793,
+    "position_rmse_m": 6.216554819456857e-06,
+    "peak_m": 6.412583508575791e-05,
+    "yaw_rmse_rad": 3.807260269043297e-07
+  },
+  "max_localization_error_m": 6.412583508575791e-05,
+  "max_wheel_cmd_rad_s": 19.08,
+  "vision_fps": 26.43,
+  "proc_ms_mean": 18.74,
+  "proc_ms_p95": 33.9,
+  "state_history": [],
+  "vision_by_state": {
+    "SINGLE": {
+      "valid": 394,
+      "total": 475,
+      "pct": 82.95,
+      "modes": {
+        "dual_single": 369,
+        "near_only": 25,
+        "none": 81
+      }
+    }
+  },
+  "topic_counts": {
+    "gt_pose": 1359,
+    "odom_filtered": 1082,
+    "path": 161,
+    "markers": 212,
+    "env_state": 212,
+    "vision_lane": 567,
+    "wheel_cmd": 953
+  }
+}

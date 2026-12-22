@@ -1,0 +1,118 @@
+{
+  "task": "task2",
+  "gt_final_world_pose": [
+    9.9999,
+    -0.1996,
+    0.0001
+  ],
+  "gt_progress_m": 9.8499,
+  "max_abs_lat_task1_gt_m": null,
+  "outer_tape_touches": 0,
+  "middle_tape_touches_following": 0,
+  "min_outer_tape_margin_m": 0.051,
+  "min_obs1_clearance_m": 0.135,
+  "min_obs2_clearance_m": 0.1341,
+  "localization": {
+    "samples": 854,
+    "position_rmse_m": 0.0006289372809277545,
+    "peak_m": 0.0012259041320016038,
+    "yaw_rmse_rad": 5.36138303062786e-05
+  },
+  "max_localization_error_m": 0.0012259041320016038,
+  "max_wheel_cmd_rad_s": 19.12,
+  "vision_fps": 26.73,
+  "proc_ms_mean": 18.56,
+  "proc_ms_p95": 29.6,
+  "state_history": [
+    {
+      "state": "FOLLOW_RIGHT",
+      "progress_m": 0.0,
+      "world_y_m": -0.2
+    },
+    {
+      "state": "CHANGE_LEFT",
+      "progress_m": 1.906,
+      "world_y_m": -0.1992
+    },
+    {
+      "state": "FOLLOW_LEFT",
+      "progress_m": 3.114,
+      "world_y_m": 0.194
+    },
+    {
+      "state": "CHANGE_RIGHT",
+      "progress_m": 5.904,
+      "world_y_m": 0.2008
+    },
+    {
+      "state": "FOLLOW_RIGHT_FINAL",
+      "progress_m": 7.118,
+      "world_y_m": -0.1934
+    },
+    {
+      "state": "FINISHED",
+      "progress_m": 9.843,
+      "world_y_m": -0.1996
+    }
+  ],
+  "vision_by_state": {
+    "FOLLOW_RIGHT": {
+      "valid": 83,
+      "total": 83,
+      "pct": 100.0,
+      "modes": {
+        "dual_verified": 83
+      }
+    },
+    "CHANGE_LEFT": {
+      "valid": 15,
+      "total": 67,
+      "pct": 22.39,
+      "modes": {
+        "far_override": 8,
+        "far_only": 7,
+        "none": 52
+      }
+    },
+    "FOLLOW_LEFT": {
+      "valid": 120,
+      "total": 121,
+      "pct": 99.17,
+      "modes": {
+        "none": 1,
+        "near_fallback": 15,
+        "dual_verified": 105
+      }
+    },
+    "CHANGE_RIGHT": {
+      "valid": 12,
+      "total": 64,
+      "pct": 18.75,
+      "modes": {
+        "far_override": 7,
+        "far_only": 5,
+        "none": 52
+      }
+    },
+    "FOLLOW_RIGHT_FINAL": {
+      "valid": 98,
+      "total": 126,
+      "pct": 77.78,
+      "modes": {
+        "near_fallback": 51,
+        "dual_verified": 47,
+        "none": 28
+      }
+    }
+  },
+  "topic_counts": {
+    "gt_pose": 1538,
+    "wheel_cmd": 1236,
+    "obs_dist": 485,
+    "vision_lane": 635,
+    "markers": 219,
+    "env_state": 219,
+    "odom_filtered": 1074,
+    "path": 171
+  }
+}

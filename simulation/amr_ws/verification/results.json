@@ -1,0 +1,737 @@
+{
+  "tasks": {
+    "task1": [
+      {
+        "folder": "verification/final1/task1_1",
+        "elapsed_s": 16.36,
+        "started": 1797177433,
+        "ended": 1797177465,
+        "gap_s": 0,
+        "replay": {
+          "recorded": {
+            "samples": 794,
+            "position_rmse_m": 6.511621108694636e-06,
+            "peak_m": 6.063957885585489e-05,
+            "yaw_rmse_rad": 3.739055704507975e-07
+          },
+          "replayed": {
+            "samples": 794,
+            "position_rmse_m": 6.513779434300003e-06,
+            "peak_m": 6.063958454892018e-05,
+            "yaw_rmse_rad": 1.4523113700812252e-07
+          },
+          "matched_transforms": 1084,
+          "topics": {
+            "/tf_static": 2,
+            "/evaluation/truth": 1361,
+            "/imu": 2301,
+            "/odom": 1151,
+            "/tf": 2694,
+            "/odometry/filtered": 1084
+          }
+        },
+        "report": {
+          "task": "task1",
+          "finish_verified": true,
+          "gt_final_world_pose": [
+            10.0523,
+            0.0008,
+            -0.0009
+          ],
+          "gt_progress_m": 9.9023,
+          "max_abs_lat_task1_gt_m": 0.0013,
+          "outer_tape_touches": 0,
+          "middle_tape_touches_following": 0,
+          "min_outer_tape_margin_m": 0.0507,
+          "min_obs1_clearance_m": null,
+          "min_obs2_clearance_m": null,
+          "localization": {
+            "samples": 794,
+            "position_rmse_m": 6.511621108713115e-06,
+            "peak_m": 6.0639578855514886e-05,
+            "yaw_rmse_rad": 3.7390557045089116e-07
+          },
+          "max_localization_error_m": 6.0639578855514886e-05,
+          "max_wheel_cmd_rad_s": 19.08,
+          "vision_fps": 27.69,
+          "proc_ms_mean": 18.37,
+          "proc_ms_p95": 31.33,
+          "state_history": [],
+          "vision_by_state": {
+            "SINGLE": {
+              "valid": 417,
+              "total": 496,
+              "pct": 84.07,
+              "modes": {
+                "dual_single": 391,
+                "near_only": 26,
+                "none": 79
+              }
+            }
+          },
+          "topic_counts": {
+            "gt_pose": 1361,
+            "wheel_cmd": 1093,
+            "odom_filtered": 1084,
+            "path": 161,
+            "markers": 212,
+            "env_state": 212,
+            "vision_lane": 520
+          }
+        }
+      },
+      {
+        "folder": "verification/final1/task1_2",
+        "elapsed_s": 16.32,
+        "started": 1797177465,
+        "ended": 1797177499,
+        "gap_s": 0,
+        "replay": {
+          "recorded": {
+            "samples": 794,
+            "position_rmse_m": 6.113553649575552e-06,
+            "peak_m": 6.155520114178446e-05,
+            "yaw_rmse_rad": 6.229568380909894e-07
+          },
+          "replayed": {
+            "samples": 794,
+            "position_rmse_m": 6.113553117343454e-06,
+            "peak_m": 6.155520110160599e-05,
+            "yaw_rmse_rad": 6.229568326383876e-07
+          },
+          "matched_transforms": 1051,
+          "topics": {
+            "/tf_static": 2,
+            "/imu": 2508,
+            "/evaluation/truth": 1480,
+            "/odom": 1254,
+            "/tf": 2807,
+            "/odometry/filtered": 1051
+          }
+        },
+        "report": {
+          "task": "task1",
+          "finish_verified": true,
+          "gt_final_world_pose": [
+            10.0511,
+            0.0008,
+            -0.0009
+          ],
+          "gt_progress_m": 9.9011,
+          "max_abs_lat_task1_gt_m": 0.0013,
+          "outer_tape_touches": 0,
+          "middle_tape_touches_following": 0,
+          "min_outer_tape_margin_m": 0.0507,
+          "min_obs1_clearance_m": null,
+          "min_obs2_clearance_m": null,
+          "localization": {
+            "samples": 794,
+            "position_rmse_m": 6.1135536495753405e-06,
+            "peak_m": 6.15552011414514e-05,
+            "yaw_rmse_rad": 6.229568380909583e-07
+          },
+          "max_localization_error_m": 6.15552011414514e-05,
+          "max_wheel_cmd_rad_s": 19.08,
+          "vision_fps": 28.29,
+          "proc_ms_mean": 16.71,
+          "proc_ms_p95": 24.74,
+          "state_history": [],
+          "vision_by_state": {
+            "SINGLE": {
+              "valid": 425,
+              "total": 500,
+              "pct": 85.0,
+              "modes": {
+                "dual_single": 399,
+                "near_only": 26,
+                "none": 75
+              }
+            }
+          },
+          "topic_counts": {
+            "gt_pose": 1480,
+            "odom_filtered": 1051,
+            "wheel_cmd": 1052,
+            "vision_lane": 592,
+            "markers": 210,
+            "env_state": 210,
+            "path": 160
+          }
+        }
+      },
+      {
+        "folder": "verification/final1/task1_3",
+        "elapsed_s": 17.22,
+        "started": 1797177499,
+        "ended": 1797177532,
+        "gap_s": 0,
+        "replay": {
+          "recorded": {
+            "samples": 794,
+            "position_rmse_m": 6.268446378786363e-06,
+            "peak_m": 6.180017896649294e-05,
+            "yaw_rmse_rad": 1.3508529353573886e-07
+          },
+          "replayed": {
+            "samples": 794,
+            "position_rmse_m": 6.268446378541686e-06,
+            "peak_m": 6.180017896649294e-05,
+            "yaw_rmse_rad": 1.350852935356353e-07
+          },
+          "matched_transforms": 1139,
+          "topics": {
+            "/tf_static": 2,
+            "/evaluation/truth": 1423,
+            "/imu": 2415,
+            "/odom": 1207,
+            "/tf": 2829,
+            "/odometry/filtered": 1139
+          }
+        },
+        "report": {
+          "task": "task1",
+          "finish_verified": true,
+          "gt_final_world_pose": [
+            10.0499,
+            0.0008,
+            -0.0009
+          ],
+          "gt_progress_m": 9.8999,
+          "max_abs_lat_task1_gt_m": 0.0013,
+          "outer_tape_touches": 0,
+          "middle_tape_touches_following": 0,
+          "min_outer_tape_margin_m": 0.0507,
+          "min_obs1_clearance_m": null,
+          "min_obs2_clearance_m": null,
+          "localization": {
+            "samples": 794,
+            "position_rmse_m": 6.2684463787933746e-06,
+            "peak_m": 6.180017896679131e-05,
+            "yaw_rmse_rad": 1.3508529353568288e-07
+          },
+          "max_localization_error_m": 6.180017896679131e-05,
+          "max_wheel_cmd_rad_s": 19.08,
+          "vision_fps": 28.37,
+          "proc_ms_mean": 17.3,
+          "proc_ms_p95": 27.71,
+          "state_history": [],
+          "vision_by_state": {
+            "SINGLE": {
+              "valid": 423,
+              "total": 515,
+              "pct": 82.14,
+              "modes": {
+                "dual_single": 397,
+                "near_only": 26,
+                "none": 92
+              }
+            }
+          },
+          "topic_counts": {
+            "gt_pose": 1423,
+            "wheel_cmd": 1142,
+            "odom_filtered": 1139,
+            "path": 161,
+            "markers": 223,
+            "env_state": 223,
+            "vision_lane": 570
+          }
+        }
+      }
+    ],
+    "task2": [
+      {
+        "folder": "verification/final2/task2_1",
+        "elapsed_s": 17.6,
+        "started": 1797177532,
+        "ended": 1797177568,
+        "gap_s": 0,
+        "replay": {
+          "recorded": {
+            "samples": 854,
+            "position_rmse_m": 0.0002335183287832376,
+            "peak_m": 0.0008537772738365771,
+            "yaw_rmse_rad": 5.0249085044126214e-05
+          },
+          "replayed": {
+            "samples": 854,
+            "position_rmse_m": 0.00023359764692338766,
+            "peak_m": 0.0008537781593311219,
+            "yaw_rmse_rad": 5.006045717355315e-05
+          },
+          "matched_transforms": 1229,
+          "topics": {
+            "/tf_static": 2,
+            "/imu": 2599,
+            "/evaluation/truth": 1537,
+            "/odom": 1299,
+            "/tf": 3048,
+            "/odometry/filtered": 1229
+          }
+        },
+        "report": {
+          "task": "task2",
+          "finish_verified": true,
+          "gt_final_world_pose": [
+            10.0562,
+            -0.1978,
+            -0.0001
+          ],
+          "gt_progress_m": 9.9062,
+          "max_abs_lat_task1_gt_m": null,
+          "outer_tape_touches": 0,
+          "middle_tape_touches_following": 0,
+          "min_outer_tape_margin_m": 0.051,
+          "min_obs1_clearance_m": 0.1352,
+          "min_obs2_clearance_m": 0.1341,
+          "localization": {
+            "samples": 854,
+            "position_rmse_m": 0.00023351832878325054,
+            "peak_m": 0.0008537772738365771,
+            "yaw_rmse_rad": 5.024908504416137e-05
+          },
+          "max_localization_error_m": 0.0008537772738365771,
+          "max_wheel_cmd_rad_s": 19.12,
+          "vision_fps": 26.11,
+          "proc_ms_mean": 19.73,
+          "proc_ms_p95": 42.1,
+          "state_history": [
+            {
+              "state": "FOLLOW_RIGHT",
+              "progress_m": 0.0,
+              "world_y_m": -0.2,
+              "detected": false,
+              "range_m": 3.591719388961792
+            },
+            {
+              "state": "CHANGE_LEFT",
+              "progress_m": 1.963,
+              "world_y_m": -0.1992,
+              "detected": true,
+              "range_m": 1.6709911823272705
+            },
+            {
+              "state": "FOLLOW_LEFT",
+              "progress_m": 3.158,
+              "world_y_m": 0.1945,
+              "detected": false,
+              "range_m": null
+            },
+            {
+              "state": "CHANGE_RIGHT",
+              "progress_m": 5.934,
+              "world_y_m": 0.2008,
+              "detected": true,
+              "range_m": 1.6803003549575806
+            },
+            {
+              "state": "FOLLOW_RIGHT_FINAL",
+              "progress_m": 7.133,
+              "world_y_m": -0.1942,
+              "detected": false,
+              "range_m": null
+            },
+            {
+              "state": "FINISHED",
+              "progress_m": 9.893,
+              "world_y_m": -0.1978,
+              "detected": false,
+              "range_m": null
+            }
+          ],
+          "vision_by_state": {
+            "FOLLOW_RIGHT": {
+              "valid": 81,
+              "total": 81,
+              "pct": 100.0,
+              "modes": {
+                "dual_verified": 81
+              }
+            },
+            "CHANGE_LEFT": {
+              "valid": 14,
+              "total": 61,
+              "pct": 22.95,
+              "modes": {
+                "dual_verified": 1,
+                "far_override": 7,
+                "far_only": 6,
+                "none": 47
+              }
+            },
+            "FOLLOW_LEFT": {
+              "valid": 122,
+              "total": 124,
+              "pct": 98.39,
+              "modes": {
+                "none": 2,
+                "near_fallback": 11,
+                "dual_verified": 111
+              }
+            },
+            "CHANGE_RIGHT": {
+              "valid": 18,
+              "total": 68,
+              "pct": 26.47,
+              "modes": {
+                "dual_verified": 1,
+                "far_override": 9,
+                "far_only": 8,
+                "none": 50
+              }
+            },
+            "FOLLOW_RIGHT_FINAL": {
+              "valid": 92,
+              "total": 120,
+              "pct": 76.67,
+              "modes": {
+                "near_fallback": 50,
+                "dual_verified": 42,
+                "none": 28
+              }
+            }
+          },
+          "topic_counts": {
+            "gt_pose": 1537,
+            "wheel_cmd": 1243,
+            "odom_filtered": 1229,
+            "path": 173,
+            "obs_detected": 486,
+            "obs_dist": 486,
+            "markers": 241,
+            "env_state": 241,
+            "vision_lane": 574
+          }
+        }
+      },
+      {
+        "folder": "verification/final2/task2_2",
+        "elapsed_s": 18.28,
+        "started": 1797177568,
+        "ended": 1797177604,
+        "gap_s": 0,
+        "replay": {
+          "recorded": {
+            "samples": 853,
+            "position_rmse_m": 0.00022308187123040526,
+            "peak_m": 0.0008359842416589663,
+            "yaw_rmse_rad": 7.525464936026224e-05
+          },
+          "replayed": {
+            "samples": 853,
+            "position_rmse_m": 0.00022414137682003266,
+            "peak_m": 0.0008363998550894399,
+            "yaw_rmse_rad": 4.898059289648391e-05
+          },
+          "matched_transforms": 1267,
+          "topics": {
+            "/tf_static": 2,
+            "/evaluation/truth": 1596,
+            "/imu": 2699,
+            "/odom": 1349,
+            "/tf": 3156,
+            "/odometry/filtered": 1267
+          }
+        },
+        "report": {
+          "task": "task2",
+          "finish_verified": true,
+          "gt_final_world_pose": [
+            10.0519,
+            -0.1996,
+            0.0001
+          ],
+          "gt_progress_m": 9.9019,
+          "max_abs_lat_task1_gt_m": null,
+          "outer_tape_touches": 0,
+          "middle_tape_touches_following": 0,
+          "min_outer_tape_margin_m": 0.051,
+          "min_obs1_clearance_m": 0.1348,
+          "min_obs2_clearance_m": 0.1342,
+          "localization": {
+            "samples": 853,
+            "position_rmse_m": 0.0002230818712304306,
+            "peak_m": 0.0008359842416607495,
+            "yaw_rmse_rad": 7.525464936023921e-05
+          },
+          "max_localization_error_m": 0.0008359842416607495,
+          "max_wheel_cmd_rad_s": 19.14,
+          "vision_fps": 26.53,
+          "proc_ms_mean": 19.49,
+          "proc_ms_p95": 36.05,
+          "state_history": [
+            {
+              "state": "FOLLOW_RIGHT",
+              "progress_m": 0.0,
+              "world_y_m": -0.2,
+              "detected": false,
+              "range_m": 3.591719388961792
+            },
+            {
+              "state": "CHANGE_LEFT",
+              "progress_m": 1.951,
+              "world_y_m": -0.1992,
+              "detected": true,
+              "range_m": 1.6690963506698608
+            },
+            {
+              "state": "FOLLOW_LEFT",
+              "progress_m": 3.157,
+              "world_y_m": 0.194,
+              "detected": false,
+              "range_m": null
+            },
+            {
+              "state": "CHANGE_RIGHT",
+              "progress_m": 5.933,
+              "world_y_m": 0.2008,
+              "detected": true,
+              "range_m": 1.6736927032470703
+            },
+            {
+              "state": "FOLLOW_RIGHT_FINAL",
+              "progress_m": 7.144,
+              "world_y_m": -0.193,
+              "detected": false,
+              "range_m": null
+            },
+            {
+              "state": "FINISHED",
+              "progress_m": 9.89,
+              "world_y_m": -0.1996,
+              "detected": false,
+              "range_m": null
+            }
+          ],
+          "vision_by_state": {
+            "FOLLOW_RIGHT": {
+              "valid": 86,
+              "total": 86,
+              "pct": 100.0,
+              "modes": {
+                "dual_verified": 86
+              }
+            },
+            "CHANGE_LEFT": {
+              "valid": 18,
+              "total": 68,
+              "pct": 26.47,
+              "modes": {
+                "dual_verified": 1,
+                "far_override": 10,
+                "far_only": 7,
+                "none": 50
+              }
+            },
+            "FOLLOW_LEFT": {
+              "valid": 117,
+              "total": 118,
+              "pct": 99.15,
+              "modes": {
+                "none": 1,
+                "near_fallback": 11,
+                "dual_verified": 106
+              }
+            },
+            "CHANGE_RIGHT": {
+              "valid": 14,
+              "total": 62,
+              "pct": 22.58,
+              "modes": {
+                "far_override": 7,
+                "far_only": 7,
+                "none": 48
+              }
+            },
+            "FOLLOW_RIGHT_FINAL": {
+              "valid": 97,
+              "total": 126,
+              "pct": 76.98,
+              "modes": {
+                "near_fallback": 52,
+                "dual_verified": 45,
+                "none": 29
+              }
+            }
+          },
+          "topic_counts": {
+            "gt_pose": 1596,
+            "wheel_cmd": 1292,
+            "odom_filtered": 1267,
+            "path": 173,
+            "obs_detected": 495,
+            "markers": 247,
+            "env_state": 247,
+            "obs_dist": 493,
+            "vision_lane": 615
+          }
+        }
+      },
+      {
+        "folder": "verification/final2/task2_3",
+        "elapsed_s": 17.6,
+        "started": 1797177604,
+        "ended": 1797177639,
+        "gap_s": 0,
+        "replay": {
+          "recorded": {
+            "samples": 855,
+            "position_rmse_m": 0.00043955185399863406,
+            "peak_m": 0.001151116880200714,
+            "yaw_rmse_rad": 5.27756127682885e-05
+          },
+          "replayed": {
+            "samples": 855,
+            "position_rmse_m": 0.00043955185402354236,
+            "peak_m": 0.0011511168801681207,
+            "yaw_rmse_rad": 5.277561276820401e-05
+          },
+          "matched_transforms": 1097,
+          "topics": {
+            "/tf_static": 2,
+            "/evaluation/truth": 1536,
+            "/imu": 2600,
+            "/odom": 1300,
+            "/tf": 2917,
+            "/odometry/filtered": 1097
+          }
+        },
+        "report": {
+          "task": "task2",
+          "finish_verified": true,
+          "gt_final_world_pose": [
+            10.0558,
+            -0.1978,
+            -0.0001
+          ],
+          "gt_progress_m": 9.9058,
+          "max_abs_lat_task1_gt_m": null,
+          "outer_tape_touches": 0,
+          "middle_tape_touches_following": 0,
+          "min_outer_tape_margin_m": 0.051,
+          "min_obs1_clearance_m": 0.135,
+          "min_obs2_clearance_m": 0.1331,
+          "localization": {
+            "samples": 855,
+            "position_rmse_m": 0.0004395518539986308,
+            "peak_m": 0.0011511168802016073,
+            "yaw_rmse_rad": 5.277561276827093e-05
+          },
+          "max_localization_error_m": 0.0011511168802016073,
+          "max_wheel_cmd_rad_s": 19.14,
+          "vision_fps": 26.43,
+          "proc_ms_mean": 18.86,
+          "proc_ms_p95": 29.97,
+          "state_history": [
+            {
+              "state": "FOLLOW_RIGHT",
+              "progress_m": 0.0,
+              "world_y_m": -0.2,
+              "detected": false,
+              "range_m": 3.591719388961792
+            },
+            {
+              "state": "CHANGE_LEFT",
+              "progress_m": 1.924,
+              "world_y_m": -0.1993,
+              "detected": true,
+              "range_m": 1.6927138566970825
+            },
+            {
+              "state": "FOLLOW_LEFT",
+              "progress_m": 3.12,
+              "world_y_m": 0.194,
+              "detected": false,
+              "range_m": null
+            },
+            {
+              "state": "CHANGE_RIGHT",
+              "progress_m": 5.946,
+              "world_y_m": 0.2008,
+              "detected": true,
+              "range_m": 1.6801261901855469
+            },
+            {
+              "state": "FOLLOW_RIGHT_FINAL",
+              "progress_m": 7.145,
+              "world_y_m": -0.1927,
+              "detected": false,
+              "range_m": null
+            },
+            {
+              "state": "FINISHED",
+              "progress_m": 9.892,
+              "world_y_m": -0.1978,
+              "detected": false,
+              "range_m": null
+            }
+          ],
+          "vision_by_state": {
+            "FOLLOW_RIGHT": {
+              "valid": 84,
+              "total": 84,
+              "pct": 100.0,
+              "modes": {
+                "dual_verified": 84
+              }
+            },
+            "CHANGE_LEFT": {
+              "valid": 15,
+              "total": 67,
+              "pct": 22.39,
+              "modes": {
+                "dual_verified": 1,
+                "far_override": 9,
+                "far_only": 5,
+                "none": 52
+              }
+            },
+            "FOLLOW_LEFT": {
+              "valid": 120,
+              "total": 121,
+              "pct": 99.17,
+              "modes": {
+                "none": 1,
+                "near_fallback": 13,
+                "dual_verified": 107
+              }
+            },
+            "CHANGE_RIGHT": {
+              "valid": 14,
+              "total": 63,
+              "pct": 22.22,
+              "modes": {
+                "dual_verified": 1,
+                "far_override": 7,
+                "far_only": 6,
+                "none": 49
+              }
+            },
+            "FOLLOW_RIGHT_FINAL": {
+              "valid": 95,
+              "total": 125,
+              "pct": 76.0,
+              "modes": {
+                "near_fallback": 51,
+                "dual_verified": 44,
+                "none": 30
+              }
+            }
+          },
+          "topic_counts": {
+            "gt_pose": 1536,
+            "wheel_cmd": 1243,
+            "obs_detected": 487,
+            "obs_dist": 487,
+            "vision_lane": 639,
+            "odom_filtered": 1097,
+            "markers": 221,
+            "env_state": 221,
+            "path": 172
+          }
+        }
+      }
+    ]
+  },
+  "combined_best_s": 33.92
+}
