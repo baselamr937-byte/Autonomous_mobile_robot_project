@@ -2,6 +2,7 @@
 simulation/amr_ws/build/
 simulation/amr_ws/install/
 simulation/amr_ws/log/
+simulation/New folder/
 
 # Noisy intermediate dev trials & raw debug dumps (kept locally, excluded from repo)
 simulation/amr_ws/verification/runner_interrupted/
